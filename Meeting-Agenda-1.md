@@ -1,4 +1,4 @@
-**Date/Location:** 29-November-2023, Zoom/ Google Meet
+**Date/Location:** 30-November-2023, Google Meet
 
 **Information Updates/Reminders**
 
