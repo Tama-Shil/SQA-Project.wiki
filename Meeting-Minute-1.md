@@ -16,15 +16,15 @@ End Time: 12:58 pm
 **Actions** 
 ===========
 
-**1.**Setting up the necessary tools for project management.
+1.Setting up the necessary tools for project management.
 
  • Create a Trello Board.
 
  • Preparing Meeting Minute.
 
-**2.**Defining Coding Standard.
+2.Defining Coding Standard.
 
-**3.**Research on Documentation Tool.
+3.Research on Documentation Tool.
 
 | Action	| Allocated team member(s)	| Deadline   |
 |-----------|---------------------------|------------|
