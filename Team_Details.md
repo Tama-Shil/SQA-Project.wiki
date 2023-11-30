@@ -1,22 +1,19 @@
-![](./ju_logo.png)Department of
-
-**Computer Science & Engineering**
+![](./ju_logo.png)
 
 **Project: Hospital Management System**
 
 **Team Members:**
  ------------------------------------------------------------------------
 
-  Sadia Afrin (SA)        -   339       -           191321
+  Sadia Afrin (SA)        	-   339       -      191321
 
-  Tama Shil (TS)          -   342       -           191324
+  Tama Shil (TS)          	-   342       -      191324
 
-  Prokash Maitra Shakkhar -   370       -           191372
-  (PMS)                                             
+  Prokash Maitra Shakkhar (PMS) -   370       -      191372
+                                              
+  Pritam Saha (PS)        	-   375       -      191354
 
-  Pritam Saha (PS)        -   375       -           191354
-
-  Nasim Hossain (NH)      -   391       -           191374
+  Nasim Hossain (NH)      	-   391       -      191374
   ------------------------------------------------------------------------
 
 
