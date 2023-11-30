@@ -1,1 +1,1 @@
-Welcome to the SQA-Project wiki!
+Welcome to the Hospital Management System Project.
