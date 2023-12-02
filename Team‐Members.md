@@ -9,7 +9,7 @@
 
   Tama Shil (TS)          	-   342       -      191324
 
-  Prokash Maitra Shakkhar (PMS) -   370       -      191372
+  Prokash Maitra (PM)           -   370       -      191372
                                               
   Pritam Saha (PS)        	-   375       -      191354
  
