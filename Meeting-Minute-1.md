@@ -1,6 +1,6 @@
 Date/Location: 30-11-2023, GOOGLE MEET
 
-Attendees: Sadia Afrin (SA), Tama Shil (TS), Prokash MaitraShakkhar (PMS), Pritam Saha (PS) & Nasim Hossain (NH).
+Attendees: Sadia Afrin (SA), Tama Shil (TS), Prokash Maitra (PM), Pritam Saha (PS) & Nasim Hossain (NH).
 
 Start Time: 12:02 pm
 
@@ -28,6 +28,6 @@ End Time: 12:58 pm
 
 | Action	| Allocated team member(s)	| Deadline   |
 |-----------|---------------------------|------------|
-| Action-1	| SA	                    | 30/11/2023 |
-| Action-2	| PMS, NH	                | 01/12/2023 | 
+| Action-1	| SA	                        | 30/11/2023 |
+| Action-2	| PM, NH	                | 01/12/2023 | 
 | Action-3	| TS, PS	                | 01/12/2023 |
