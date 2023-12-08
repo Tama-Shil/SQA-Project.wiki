@@ -1,4 +1,4 @@
-# **Introduction**
+# Chapter 1: Introduction
 
 ## 1.1	Purpose
 ## 1.2	Intended Audience
@@ -6,7 +6,7 @@
 ## 1.4	Product Scope
 ## 1.5	Risk Definition 
 
-# Overall Description
+# Chapter 2: Overall Description
 ## 2.1	User Classes and Characteristics
 ## 2.2	User Needs
 ## 2.3	Operating Environment
@@ -80,7 +80,55 @@ _2.Scalability:_
 * Design considerations for energy-efficient technologies.
 * Compliance with environmental standards and sustainability goals
 ## 2.5	Assumptions 
+There are some potential factors and assumptions that may impact the fulfillment of requirements. Here are
+some factors and assumptions to consider:
+### Factors that may impact fulfillment of requirements:
+**1. Budget Constraints:**
+* Limited financial resources may impact the ability to implement certain features or acquire necessary hardware and software.
 
-# Requirements
+**2. Time Constraints:**
+* Tight project deadlines may affect the thorough testing and validation of the system, potentially leading to compromises in quality.
+
+**3. Resource Availability:**
+* Availability of skilled personnel, can impact the speed and quality of system development.
+
+**4. Technological Changes:**
+* Rapid changes in technology may impact the compatibility and longevity of the chosen technologies for the HMS(Hospital Management System).
+
+**5. User Acceptance:**
+* User acceptance is critical for the success of the system; resistance or reluctance from end-users may impact the effectiveness of the HMS.
+
+### Assumptions that may turn out to be false:
+
+**1. User Adoption:**
+* Assuming that all users will seamlessly adopt the new system without resistance might be overly optimistic. User training and change management strategies should be robust.
+
+**2. Data Accuracy:**
+* Assuming that all data entered into the system will be accurate may not hold true. Data validation and cleansing processes should be in place to handle potential inaccuracies.
+
+**3. Hardware/Software Compatibility:**
+* Assuming that the chosen hardware and software will remain compatible over time may lead to issues as technologies evolve. Regular updates and compatibility checks are necessary.
+
+**4. Scalability:**
+* Assuming that the system will seamlessly scale to accommodate future growth may be unrealistic. Periodic assessments and scalability planning should be part of the long-term strategy.
+
+**5. Stakeholder Involvement:**
+* Assuming consistent and active stakeholder involvement throughout the project might be optimistic. It’s essential to have mechanisms in place to ensure ongoing communication and collaboration.
+
+
+# Chapter 3: Requirements
+
 ## 3.1	Functional Requirements
+
+### 3.1.1: Book ambulance
+
+### 3.1.2: Make appointment
+### 3.1.3: Prescribe patient
+### 3.1.4: Conduct medical test
+### 3.1.5:  Collect report
+### 3.1.6: Get admitted
+### 3.1.7: Allot bed/cabin
+### 3.1.8: Buy medicine
+### 3.1.9: Create bill and discharge patient 
+### 3.1.10: Pay bill
 ## 3.2	Non Functional Requirements
