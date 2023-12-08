@@ -273,4 +273,13 @@ The system should generate and make available a digital receipt for the purchase
 
 ## 3.2	Non Functional Requirements
 ***
+**Performance Requirements:**
 
+**Security Requirements:**
+
+**Safety Requirements:**
+
+**Quality Requirements:**
+
+## Appendices
+### Glossary:
