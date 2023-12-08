@@ -58,6 +58,27 @@ _2.Scalability:_
 ### • Network Requirements
 * wired (Ethernet) and wireless (WiFi) network connection
 ## 2.4	Constraints
+### 1. Technology Constraints:
+* Compatibility with existing technologies in the hospital infrastructure.
+* Adherence to technology standards and protocols.
+### 2. Time Constraints:
+* Project timelines and deadlines for system development and deployment.
+* Time required for testing, training, and implementation.
+### 3. Budget Constraints:
+* Financial limitations for the development, maintenance, and ongoing support of the system.
+* Cost-effective technology solutions.
+### 4. Regulatory Compliance:
+* Adherence to local building codes and regulations.
+* Compliance with healthcare and data protection laws.
+### 5. Resource Availability:
+* Availability of skilled architects, developers, and project managers.
+* Access to necessary construction materials and equipment.
+### 6. Building Codes:
+* Adherence to local and international building codes.
+* Compliance with safety and accessibility standards.
+### 7. Energy Efficiency:
+* Design considerations for energy-efficient technologies.
+* Compliance with environmental standards and sustainability goals
 ## 2.5	Assumptions 
 
 # Requirements
