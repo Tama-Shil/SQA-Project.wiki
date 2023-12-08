@@ -10,6 +10,53 @@
 ## 2.1	User Classes and Characteristics
 ## 2.2	User Needs
 ## 2.3	Operating Environment
+
+Operating environment for Hospital Management System is shown as below-
+
+### • Hardware Requirements:
+* Personal Computers (PCs) or laptops with at least :
+(Processor: Intel Core i3 or equivalent,
+RAM: 4 GB or higher,
+Storage: 250 GB HDD or SSD)
+
+* Mobile Devices:( Compatible with iOS and Android platforms)
+### • Software Requirements:
+
+_1. Operating System:_
+
+* Server: Linux (Ubuntu, CentOS) or Windows.
+
+*  Workstations: Windows, macOS, or Linux.
+* Mobile Devices: iOS or Android.
+
+
+_2. Database Management System:_
+
+* MySQL or Microsoft SQL Server
+
+_3. Programming Languages:_
+* HTML, CSS, JavaScript (UI).
+* Backend: Python
+
+_4. Security Software:_
+* Encryption for data transmission.
+* Firewall, antivirus.
+
+_5. Authentication and Authorization_
+* Secure login methods
+* Role-based permissions
+
+### • Environmental Considerations:
+
+_1.Backup and Disaster Recovery:_
+* Regular data backups.
+* Robust disaster recovery plan.
+
+_2.Scalability:_
+* Design for easy Scalability.
+
+### • Network Requirements
+* wired (Ethernet) and wireless (WiFi) network connection
 ## 2.4	Constraints
 ## 2.5	Assumptions 
 
