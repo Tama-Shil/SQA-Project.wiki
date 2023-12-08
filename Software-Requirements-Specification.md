@@ -135,14 +135,65 @@ some factors and assumptions to consider:
 
 ### 3.1.5:  Collect report
 ***
+**As a** patient, **I want** to access, view and download my test reports, **so that** I can access my medical reports, understand about my health and actively take part in my treatment decisions.
+
+**Acceptance Criteria:**
+
+* The medical report should include details such as test type, date and any important notes.
+
+* The medical report should be available to be downloaded in commonly used formats (e.g. PDF).
+
+* I should be notified when my reports become available.
+
+* Lastly, my medical information should be kept confidential and secured.
+
+**Confirmation:**
+
+**Success:**
+
+* Each time I access a report, a success message should appear, displaying the report details and
+confirming successful retrieval.
+
+* After initiating the download, a success confirmation should display, indicating the successful down-
+load of the report.
+
+* Whenever a new report or update is available, a notification should pop up, confirming the avail-
+ability of new information.
+
+* An assurance message confirming the security of the patient’s medical information should appear
+within the portal.
+
+**Failure:**
+
+* If there is an issue retrieving a report, an error message should appear, indicating the failure and
+advising to try again later.
+
+* In case of download failure, an error message should appear, notifying the patient about the issue
+and suggesting alternative actions.
+
 
 ### 3.1.6: Get admitted
 ***
+**As a** patient, **I want** to initiate the process of admission through the Hospital Management System (HMS), **so that** I can receive necessary medical care and treatment at the hospital.
+
+**Acceptance Criteria:**
+* I should be able to access HMS admission section and provide necessary information.
+* I should receive confirmation of admission and allocated bed with assigned room.
+
+**Confirmation:**
+
+**Success:**
+
+1. Upon successful submission of personal and medical details, a confirmation message should display, indicating that the admission process has been initiated.
+2. Upon verification and approval of the admission request by hospital staff, a confirmation message should appear, indicating the successful approval of the admission, providing details about the bed number and room.
+
+**Failure:**
+1. If there is a submission failure due to incomplete or incorrect information, an error message should appear, guiding the patient to fill in the necessary details accurately.
+2. In case of rejection due to any reason, an error message should be displayed, informing the patient about the rejection and providing alternative instructions or options and if there is an issue with bed allocation, an error message should appear, advising the patient to contact the hospital staff
+for assistance.
 
 ### 3.1.7: Allocate Bed
 ***
-
-
 **As a** hospital administrator, **I want to** be able to allocate beds for patients, **So that** I can efficiently manage the hospital's bed occupancy and provide timely care to patients.
 
 **Acceptance Criteria:**
