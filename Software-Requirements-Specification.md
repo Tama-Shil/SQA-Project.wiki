@@ -138,14 +138,10 @@ some factors and assumptions to consider:
 **As a** patient, **I want** to access, view and download my test reports, **so that** I can access my medical reports, understand about my health and actively take part in my treatment decisions.
 
 **Acceptance Criteria:**
-
-* The medical report should include details such as test type, date and any important notes.
-
-* The medical report should be available to be downloaded in commonly used formats (e.g. PDF).
-
-* I should be notified when my reports become available.
-
-* Lastly, my medical information should be kept confidential and secured.
+1. The medical report should include details such as test type, date and any important notes.
+1. The medical report should be available to be downloaded in commonly used formats (e.g. PDF).
+1. I should be notified when my reports become available.
+1. Lastly, my medical information should be kept confidential and secured.
 
 **Confirmation:**
 
@@ -177,8 +173,8 @@ and suggesting alternative actions.
 **As a** patient, **I want** to initiate the process of admission through the Hospital Management System (HMS), **so that** I can receive necessary medical care and treatment at the hospital.
 
 **Acceptance Criteria:**
-* I should be able to access HMS admission section and provide necessary information.
-* I should receive confirmation of admission and allocated bed with assigned room.
+1. I should be able to access HMS admission section and provide necessary information.
+1. I should receive confirmation of admission and allocated bed with assigned room.
 
 **Confirmation:**
 
@@ -197,22 +193,10 @@ for assistance.
 **As a** hospital administrator, **I want to** be able to allocate beds for patients, **So that** I can efficiently manage the hospital's bed occupancy and provide timely care to patients.
 
 **Acceptance Criteria:**
-
-_1.	Access Bed Occupancy Status:_
-
-As a user, I want to access the hospital management system to view the current bed occupancy status beds along with their types (e.g., general, private, intensive care).
-
-_2.	Real-time Bed Availability Updates:_
-
-The system should provide real-time updates on bed availability to avoid double allocations.
-
-_3.	Update Patient's Record:_
-
-After allocation, the system should update the patient's record with the assigned bed details.
-
-_4.	Trigger Notifications:_
-
-The bed allocation process should trigger notifications to relevant hospital staff, including nurses and administrative personnel.
+1. Access Bed Occupancy Status: As a user, I want to access the hospital management system to view the current bed occupancy status beds along with their types (e.g., general, private, intensive care).
+1. Real-time Bed Availability Updates: The system should provide real-time updates on bed availability to avoid double allocations.
+1. Update Patient's Record: After allocation, the system should update the patient's record with the assigned bed details.
+1. Trigger Notifications: The bed allocation process should trigger notifications to relevant hospital staff, including nurses and administrative personnel.
 
 **Success:**
 * Upon successful bed allocation, a confirmation message should be displayed, indicating the assigned bed details for the patient.
@@ -230,30 +214,12 @@ The bed allocation process should trigger notifications to relevant hospital sta
 **As an** admitted patient, **I want** to purchase prescribed medicines through the hospital management system, **So that** I can conveniently obtain the necessary medications prescribed by my doctor. 
 
 **Acceptance Criteria:** 
-
-_1.	Verify Prescription Details:_
-
-The system should allow patient to review and verify the details of the prescribed medicines.
-
-_2.	Add Medicines to Cart:_
-
-Patient should be able to add the prescribed medicines to a virtual cart within the patient portal for easy purchase.
-
-_3.	View Total Cost:_
-
-The system should calculate and display the total cost of the selected medicines in the cart, including any applicable taxes or fees.
-
-_4.	Provide Secure Payment Options:_
-
-The system should offer secure payment options, such as credit/debit cards or other approved methods, for the purchase of prescribed medicines.
-
-_5.	Track Order Status:_
-
-After completing the purchase, the system should provide real-time updates on the status of the order.
-
-_6.	Access Digital Receipt:_
-
-The system should generate and make available a digital receipt for the purchased medicines, accessible to the patient through the patient portal for reference or reimbursement purposes.
+1. Verify Prescription Details: The system should allow patient to review and verify the details of the prescribed medicines.
+1. Add Medicines to Cart: Patient should be able to add the prescribed medicines to a virtual cart within the patient portal for easy purchase.
+1. View Total Cost: The system should calculate and display the total cost of the selected medicines in the cart, including any applicable taxes or fees.
+1. Provide Secure Payment Options: The system should offer secure payment options, such as credit/debit cards or other approved methods, for the purchase of prescribed medicines.
+1. Track Order Status: After completing the purchase, the system should provide real-time updates on the status of the order.
+1. Access Digital Receipt: The system should generate and make available a digital receipt for the purchased medicines, accessible to the patient through the patient portal for reference or reimbursement purposes.
 
 **Success:**
 * After confirming the purchase, patient should receive a success message indicating that the purchase order has been successfully submitted.
@@ -267,19 +233,74 @@ The system should generate and make available a digital receipt for the purchase
 
 ### 3.1.9: Create bill and discharge patient
 ***
- 
+**As a** Billing and Discharge Coordinator in the hospital, **I want** to efficiently create a detailed bill for a patient’s medical services and initiate the discharge process, **So that** the patient can receive a transparent summary of charges and complete the hospital stay seamlessly.
+
+**Acceptance Criteria:**
+
+1. The user should easily access the patient’s record from the hospital management system.
+1. The system should automatically calculate total charges, considering treatment details and additional services.
+1. The system should provide the user with the option to apply discounts or waivers, ensuring flexibility in billing.
+1. The system should notify the financial department promptly for seamless processing.
+1. The user should initiate the discharge process for the patient once the bill is settled.
+1. The system should generate a discharge summary for the patient, including treatment details, medications, and follow-up instructions.
+
+**Success:**
+* Upon successful bill generation, a confirmation message should be provided
+* The patient should receive a copy of the bill for review and payment.
+* The patient’s status should be updated to "Ready for Discharge."
+* After discharge confirmation, the patient’s record should be updated to "Discharged," and the room should be marked as available.
+* Upon successful discharge, a confirmation message should affirm that the patient has been successfully discharged.
+* The system should prompt me to provide any additional feedback or notes related to the discharge process.
+
+**Failure:**
+
+* In case of errors in the treatment details, the system should provide a notification, allowing correction before bill generation.
+* If the bill is not settled, the system should prevent the discharge process and notify me to ensure payment completion.
+
 ### 3.1.10: Pay bill
 ***
+**As a** Patient, **I want** to conveniently and securely pay the hospital bill for medical services received, **So that** the financial transaction is smooth, and I can complete the payment process efficiently.
 
+**Acceptance Criteria:**
+1. The user should have access to the hospital’s billing portal to view the detailed bill for the medical services received.
+1. The system should display a clear breakdown of charges, including medical procedures, medications, and any additional services.
+1. The user can choose from various payment methods such as credit card, debit card, phone pay or other accepted modes of payment.
+1. The system should provide a secure and user-friendly interface for entering payment details.
+1. The payment status should be updated in the hospital management system.
+
+**Success:**
+* Upon successful payment, a confirmation message should be displayed, providing details of the completed transaction.
+* The payment status should be updated in the hospital management system, reflecting the successful transaction.
+* The system should update the patient’s record, marking the bill as paid.
+* A payment confirmation receipt should be generated and made available for download or print.
+
+Failure:
+* If there are issues with the payment transaction, the system should display an error message with guidance on resolving the issue.
+* In case of multiple failed attempts, the system should prompt the user to contact support for assistance.
 ## 3.2	Non Functional Requirements
 ***
-**Performance Requirements:**
-
-**Security Requirements:**
-
-**Safety Requirements:**
-
-**Quality Requirements:**
+1. **Performance Requirements:**
+* **Response Time:** System should respond within 2 seconds.
+* **Throughput:** Handle 100 concurrent user sessions efficiently.
+* **Scalability:** Scale horizontally for a 20 percent increase in users in two years.
+* **Availability:** Maintain 99.5 percent up time, allowing for scheduled maintenance.
+* **Reliability:** Experience no more than one critical failure per month; recover within 30 minutes.
+1. **Security Requirements:**
+* **Access Control:** Role-based access to patient information.
+* **Authentication and Authorization:** Secure user authentication; role-based authorization.
+* **Data Encryption:** Encrypt data transmission and stored data using industry standards.
+1. **Safety Requirements:**
+* **Patient Safety:** Provide accurate and up-to-date patient records.
+* **Error Handling:** Implement robust mechanisms to prevent data corruption.
+* **Backup and Recovery:** Regularly backup the database; establish a disaster recovery plan.
+1. **Quality Requirements:**
+* **Usability:** Intuitive and user-friendly interface; minimal training required.
+* **Compliance:** Comply with healthcare data protection regulations (e.g., HIPAA).
+* **Performance Monitoring:** Implement continuous performance monitoring tools.
+* **Software Maintenance:** Regular updates for bug fixes, security, and stability.
 
 ## Appendices
 ### Glossary:
+* HIPAA: Healthcare data protection regulations
+* CSS: Cascading Style Sheets. CSS is a computer language for laying out and structuring web pages (HTML or XML).
+* JS: JavaScript is a lightweight interpreted (or just-in-time compiled) programming language with first- class functions
