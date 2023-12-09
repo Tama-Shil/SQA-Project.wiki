@@ -1,68 +1,48 @@
 # Chapter 1: Introduction
 
 ## 1.1	Purpose
-A Hospital Management System (HMS) integrates and streamlines a variety of clinical and administrative
-duties essential to the effective operation of healthcare institutions.
-The purpose of a Hospital Management System is:
-• To centralize patient information for efficient management of records and treatment plans.
-• To optimize appointment scheduling and resource allocation.
-• To facilitate easy communication among healthcare professionals.
-• To manage inventory, billing and financial processes optimally.
-• To digitize medical records to enhance accuracy and accessibility, aiming to elevate the standard of
-healthcare.
+A Hospital Management System (HMS) integrates and streamlines a variety of clinical and administrative duties essential to the effective operation of healthcare institutions. The purposes of an HMS include:
+
+- **Centralizing Patient Information:** For efficient management of records and treatment plans.
+- **Optimizing Appointment Scheduling:** Ensuring resource allocation and efficient scheduling.
+- **Facilitating Communication:** Among healthcare professionals for streamlined collaboration.
+- **Managing Inventory and Finances:** Including billing and financial processes.
+- **Digitizing Medical Records:** Enhancing accuracy and accessibility, aiming to elevate healthcare standards.
+
 ## 1.2	Intended Audience
-In a hospital management system, the intended audience refers to the various stakeholders, professionals, or
-users who are expected to use, benefit from, or interact with the system. This includes administrators, health-
-care providers, patients, support staff, and other relevant parties who are the primary users or beneficiaries of
-the system’s functionalities and features. The system is designed to meet the needs and requirements of these
-specific groups within the healthcare environment.
-The intended audience for a hospital management system typically includes:
-• Hospital Administrators: Responsible for overseeing the overall functioning and operations of the
-hospital.
-• Healthcare Providers: Including doctors, nurses, and other medical staff directly involved in patient
-care.
-• Patients: Accessing their own medical records, scheduling appointments, and interacting with the
-healthcare system.
-• Medical Records Staff: Involved in maintaining and managing patient records.
-• Finance and Billing Departments: Handling financial transactions, invoicing, and budgeting within
-the hospital.
-• Pharmacists: Involved in inventory management and prescription dispensing.
-Each audience has specific needs and uses different aspects of the hospital management system to fulfill their
-roles within the healthcare ecosystem.
+In a hospital management system, the intended audience refers to the various stakeholders, professionals, or users who are expected to use, benefit from, or interact with the system. This includes administrators, healthcare providers, patients, support staff, and other relevant parties who are the primary users or beneficiaries of the system’s functionalities and features. The system is designed to meet the needs and requirements of these specific groups within the healthcare environment.
+
+**The Intended Audience Includes:**
+
+- **Hospital Administrators:** Responsible for overseeing the overall functioning and operations of the hospital.
+- **Healthcare Providers:** Including doctors, nurses, and other medical staff directly involved in patient care.
+- **Patients:** Accessing their own medical records, scheduling appointments, and interacting with the healthcare system.
+- **Medical Records Staff:** Involved in maintaining and managing patient records.
+- **Finance and Billing Departments:** Handling financial transactions, invoicing, and budgeting within the hospital.
+- **Pharmacists:** Involved in inventory management and prescription dispensing.
+
+Each audience has specific needs and uses different aspects of the hospital management system to fulfill their roles within the healthcare ecosystem.
+
 ## 1.3	Intended Use
-The intended use of a Hospital Management System (HMS) is to integrate and enhance various aspects of
-healthcare administration and patient care within a hospital or healthcare facility. Some key intended uses
-include:
-• Patient Information Management: An effective Hospital Management System (HMS) centralizes
-patient information, creating a comprehensive database that includes medical history, current diagnoses,
-treatment plans, prescriptions, and follow-up appointments. This centralized repository ensures that
-healthcare providers have quick access to accurate and up-to-date patient data, enabling them to make
-informed decisions and provide personalized care. Moreover, it minimizes the chances of errors arising
-from incomplete patient records.
-• Appointment Scheduling: The HMS streamlines appointment scheduling for patients and healthcare
-professionals. It introduces efficiency by allowing patients to schedule appointments online or through
-designated interfaces. For healthcare providers, it optimizes their schedules, reducing waiting times
-and ensuring that resources, including doctor availability and necessary equipment, are appropriately
-allocated. This not only enhances patient satisfaction by minimizing waiting periods but also improves
-the overall operational efficiency of the healthcare facility.
-• Inventory and Resource Management: Efficient management of hospital inventory and resources
-is critical for ensuring smooth operations. The HMS facilitates real-time tracking and management of
-medical supplies, equipment, and medications. By maintaining optimal stock levels and automating
-inventory replenishment processes, it minimizes the risk of shortages or excess stock, leading to better
-resource utilization and cost management.
-• Billing and Financial Management: A robust HMS streamlines billing processes, invoicing, and
-payment tracking. It automates billing tasks, reducing manual errors and ensuring accuracy in financial
-transactions. It generates detailed invoices that reflect the services provided to patients, tracks payments,
-and manages insurance claims. This not only simplifies the billing process for patients but also helps the
-hospital maintain a transparent and efficient financial system.
-• Patient Care Enhancement: Ultimately, the core purpose of an HMS is to improve patient care. By
-consolidating patient information, optimizing appointment scheduling, managing resources efficiently,
-and streamlining financial processes, the HMS contributes to enhancing the overall quality of care.
-Access to accurate and comprehensive patient data enables healthcare providers to make informed deci-
-sions, reducing the chances of medical errors and ensuring that patients receive personalized and timely
-treatments, ultimately leading to improved health outcomes.
-These functionalities collectively contribute to creating a well-organized, efficient, and patient-centric health-
-care environment within the hospital.
+The intended use of a Hospital Management System (HMS) is to integrate and enhance various aspects of healthcare administration and patient care within a hospital or healthcare facility. Some key intended uses include:
+
+**Patient Information Management:**
+An effective Hospital Management System centralizes patient information, creating a comprehensive database that includes medical history, current diagnoses, treatment plans, prescriptions, and follow-up appointments. This centralized repository ensures that healthcare providers have quick access to accurate and up-to-date patient data, enabling informed decisions and personalized care while minimizing errors from incomplete records.
+
+**Appointment Scheduling:**
+The HMS streamlines appointment scheduling for patients and healthcare professionals. It introduces efficiency by allowing patients to schedule appointments online or through designated interfaces. For healthcare providers, it optimizes schedules, reduces waiting times, and ensures appropriate resource allocation, improving operational efficiency and enhancing patient satisfaction.
+
+**Inventory and Resource Management:**
+Efficient management of hospital inventory and resources is critical for smooth operations. The HMS facilitates real-time tracking and management of medical supplies, equipment, and medications. It minimizes stock shortages or excess by maintaining optimal levels, leading to better resource utilization and cost management.
+
+**Billing and Financial Management:**
+A robust HMS streamlines billing processes, invoicing, and payment tracking. It automates tasks, reduces errors, and ensures accuracy in financial transactions. It simplifies billing for patients and maintains an efficient financial system by generating detailed invoices, tracking payments, and managing insurance claims.
+
+**Patient Care Enhancement:**
+The core purpose of an HMS is to improve patient care. By consolidating information, optimizing scheduling, managing resources, and streamlining financial processes, the HMS enhances the overall quality of care. Accurate and comprehensive patient data empowers providers to make informed decisions, reducing errors and ensuring personalized and timely treatments for improved health outcomes.
+
+These functionalities collectively contribute to creating a well-organized, efficient, and patient-centric healthcare environment within the hospital.
+
 ## 1.4	Product Scope
 ## 1.5	Risk Definition 
 
