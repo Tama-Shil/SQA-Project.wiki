@@ -232,12 +232,66 @@ some factors and assumptions to consider:
 
 ### 3.1.2: Make appointment
 ***
+**As a** patient, **I want** the ability to schedule appointments through the Hospital Management System, **so that** I can efficiently plan my healthcare visits and receive timely medical attention.
+
+**Acceptance Criteria:**
+
+1. Appointment Scheduling: The system should provide a user-friendly interface for selecting the desired date and time for the appointment. 
+1. Doctor Selection: The system should display relevant information about each doctor, such as specialization and availability.
+1. Appointment Confirmation: Users should have the option to confirm or modify the appointment before finalizing.
+1. Reminder Notifications: The system should send appointment confirmation notifications to users via email or SMS.
+1. Rescheduling and Cancellation: The system should allow users to reschedule appointments if needed, and the user should have the option to cancel the appointment.
+
+**Success:**
+
+* After successful doctor selection, the patient will be assigned to specific doctor.
+* After successful appointment confirmation, the patient will receive notifications about his/her appointment.
+* If the patient wants, he/she can cancel or reschedule the appointment.
+
+**Failure:**
+
+* If there is an issue in selecting doctor, an error message will appear and try again.
+* If the patient do not receive notifications, he/she will contact the administrator.
+* If there is an error rescheduling or cancelling the appointment, troubleshoot and try again later.
+
 
 ### 3.1.3: Prescribe patient
 ***
+**As a** healthcare provider, **I want** to prescribe medication for a patient through the Hospital Management System (HMS), **so that** they receive the appropriate treatment.
+
+**Acceptance Criteria:**
+
+1. I should be able to search for and select the patient for whom I am prescribing medication within the HMS prescription section.
+1. I should be able to enter prescription details, such as medication name, dosage, frequency, and duration, with options for selecting medications from a predefined list or manually entering new ones.
+1. Upon successful entry, a confirmation message should be displayed, indicating that the prescription has been initiated.
+
+**Success:**
+* After entering the prescription details, a confirmation message should be displayed, indicating the successful initiation of the prescription.
+* The prescribed medication details should be recorded in the patient’s electronic health record for future reference.
+
+**Failure:**
+
+* In the case of an error in the prescription entry, an error message should be displayed, guiding me to correct the information with specific suggestions.
+* If the prescribed medications pose contraindications or issues based on the patient’s medical history, an error message should inform me about the rejection, providing guidance on making appropriate adjustments to ensure patient safety.
 
 ### 3.1.4: Conduct medical test
 ***
+**As a** healthcare provider, **I want** to conduct medical tests for a patient through the Hospital Management System (HMS), **so that** accurate and timely diagnostic information.
+
+**Acceptance Criteria:**
+1. I should be able to access the HMS medical tests section through the healthcare provider portal.
+1. Relevant patient information, including medical history and current symptoms, should be displayed to guide the selection of appropriate medical tests.
+
+**Success:**
+
+* After ordering the medical tests, a confirmation message should be displayed, indicating that the tests have been successfully initiated.
+* The patient should receive a notification through the patient portal, informing them about the scheduled tests and providing any necessary instructions.
+
+**Failure:**
+
+* If there is an error in the test ordering process, such as incomplete information or incompatible tests, an error message should be displayed, guiding the healthcare provider to correct the information.
+* If there are issues with the sample collection process, an error message should inform the healthcare provider and patient about the problem.
+
 
 ### 3.1.5:  Collect report
 ***
@@ -248,8 +302,6 @@ some factors and assumptions to consider:
 1. The medical report should be available to be downloaded in commonly used formats (e.g. PDF).
 1. I should be notified when my reports become available.
 1. Lastly, my medical information should be kept confidential and secured.
-
-**Confirmation:**
 
 **Success:**
 
@@ -281,8 +333,6 @@ and suggesting alternative actions.
 **Acceptance Criteria:**
 1. I should be able to access HMS admission section and provide necessary information.
 1. I should receive confirmation of admission and allocated bed with assigned room.
-
-**Confirmation:**
 
 **Success:**
 
