@@ -44,7 +44,54 @@ The core purpose of an HMS is to improve patient care. By consolidating informat
 These functionalities collectively contribute to creating a well-organized, efficient, and patient-centric healthcare environment within the hospital.
 
 ## 1.4	Product Scope
+The Hospital Management System (HMS) is a comprehensive software solution designed to streamline and
+optimize the administrative and clinical operations of a healthcare facility. This system aims to enhance
+efficiency, accuracy, and overall patient care by integrating various functionalities across different departments
+within the hospital.
+### • Patient Management:
+The system facilitates the seamless registration and admission of patients,
+maintaining a robust database with unique patient identifiers. It encompasses the recording and retrieval of comprehensive patient demographic information, ensuring a centralized and accessible repository. Additionally, it tracks patient admissions, transfers, and discharges, enhancing overall operational
+transparency
+
+### • Appointment Scheduling: 
+HMS offers a sophisticated appointment scheduling module, allowing patients to schedule appointments online. It provides real-time visibility into the availability of doctors and resources, coupled with automated appointment reminders to enhance patient engagement and reduce no-show rates.
+
+### • Electronic Health Records (EHR): 
+Central to the system is the comprehensive Electronic Health Records (EHR) functionality, enabling digital storage and retrieval of patient medical records. This includes the integration of diagnostic reports, test results, and treatment plans, all accessible with role based permissions to ensure data security and patient privacy.
+
+### • Pharmacy Management: 
+Pharmacy management within the HMS encompasses inventory control of pharmaceuticals, prescription tracking, and dispensing. Integration with patient records ensures an accurate medication history, contributing to improved patient safety and streamlined healthcare delivery
+
+
+### • Staff and Resource Management: 
+HMS includes a robust staff and resource management component, addressing human resources aspects for hospital staff. It facilitates the allocation and tracking of resources such as rooms and equipment while also managing training and certification records for medical personnel.
+
+
 ## 1.5	Risk Definition 
+In this section, we address potential challenges for the Hospital Management System. It identifies and mitigates risks that could impact development, implementation, and operation. The focus is on ensuring data security, system reliability, user adoption, and regulatory compliance. The risk definitions and mitigation strategies guide stakeholders in navigating challenges for a successful software deployment.
+
+### • Data Breach:
+_Definition_: The unauthorized access, disclosure, or acquisition of sensitive patient information or confidential  ospital data, potentially leading to privacy violations, legal repercussions, and compromised patient trust.
+
+_Mitigation_: Implementation of robust encryption protocols, access controls, and regular security audits
+to safeguard against unauthorized access.
+
+
+### • System Downtime:
+_Definition_: The occurrence of periods where the Hospital Management System is inaccessible or nonoperational, leading to disruptions in patient care, administrative processes, and potential financial losses.
+
+_Mitigation_: Establishment of backup systems, redundancy measures, and proactive monitoring to minimize the impact of downtime. Implementation of effective disaster recovery plans.
+
+
+### • Lack of User Adoption:
+_Definition_: Resistance or reluctance among hospital staff and administrators to adopt and embrace the new system, resulting in under utilization, decreased productivity, and slower realization of system benefits.
+
+_Mitigation_: Change management strategies, effective communication, and involving end-users in the system design and implementation process to foster a sense of ownership and engagement.
+
+### • Lack of Scalability:
+_Definition_: The system’s inability to accommodate growing data volumes, increasing user demands, or expanding hospital operations, resulting in performance bottlenecks, decreased system responsiveness, and potential disruptions.
+
+_Mitigation_: Scalability assessments during system design, continuous performance monitoring, and proactive capacity planning to ensure the system can adapt to evolving hospital requirements.
 
 # Chapter 2: Overall Description
 ## 2.1	User Classes and Characteristics
