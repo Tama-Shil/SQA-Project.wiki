@@ -95,7 +95,108 @@ _Mitigation_: Scalability assessments during system design, continuous performan
 
 # Chapter 2: Overall Description
 ## 2.1	User Classes and Characteristics
+
+The User Classes represent different groups of people or systems that interact with the software. Here are some common user classes and their characteristics for a Hospital Management System:
+
+* **Administrative Staff:**
+   _Characteristics_: This group includes administrators, managers, and other personnel responsible for overseeing the entire hospital. They require access to comprehensive reports, analytics, and high-level decision-making tools. Security and audit trail features are crucial to monitor system usage
+
+* **Medical Staff (Doctors, Nurses):**
+     _Characteristics_: This group needs functionalities for patient management, diagnosis, treatment planning, and medical record keeping. Access to patient history, test results, and scheduling features are essential. User interfaces should be user-friendly to accommodate users with various levels of technical expertise.
+
+* **Patients:**
+    _Characteristics_: Patients should have access to a user-friendly portal for appointment scheduling, viewing test results, and accessing their medical records. Privacy and data security are critical considerations for this user class.
+
+* **Front Desk/Reception Staff:**
+    _Characteristics_: This group manages appointments, patient check-ins, and basic patient information. They require features for managing queues, handling inquiries, and ensuring the smooth flow of patients within the hospital.
+
+* **Billing and Finance Staff:**
+    _Characteristics_: This group deals with financial aspects, including billing, insurance claims, and financial reporting. The system should have robust features for managing billing cycles, generating invoices, and tracking payments.
+
+* **Laboratory and Radiology Staff:**
+   _Characteristics_: These users require features for order management, test recording, and result reporting. Integration with laboratory and radiology equipment may be necessary for seamless data exchange.
+
+* **Pharmacy Staff:**
+    _Characteristics_:_Users in the pharmacy need functionalities for managing medication inventory, prescription processing, and dispensing. Integration with the patient's record for accurate prescription information is crucial.
+
+* **System Administrators:**
+    _Characteristics_: System administrators manage user accounts, security settings, and system maintenance. They need access to configuration settings, backup and recovery tools, and system logs for monitoring.
+
+* **External Regulatory Authorities:**
+    _Characteristics_: Depending on the region, there may be external entities that require access to certain data for regulatory purposes. The system should support compliance with healthcare regulations and standards.
+
+* **Technical Support Staff:**
+     _Characteristics_: This group provides technical assistance and troubleshooting. They need access to system logs, error reports, and tools for diagnosing and resolving technical issues
+
+
+
 ## 2.2	User Needs
+
+User needs represent the functionalities and features that users, including administrators, medical staff, and patients, require for effective and efficient utilization of the software. Here is an outline of user needs for a Hospital Management System:
+
+* **Administrative Staff:**
+   _User Needs_:
+     - Comprehensive Reporting: Generate detailed reports for hospital performance, financial status, and resource utilization.
+     - User Management: Administer user accounts, roles, and access permissions.
+     - Decision Support: Access tools for informed decision-making based on real-time data.
+
+* **Medical Staff (Doctors, Nurses):**
+    _User Needs_:
+     - Patient Management: Record and manage patient information, medical history, and treatment plans.
+     - Diagnosis and Treatment Tools: Access tools for diagnosis, treatment planning, and prescription generation.
+     - Integration: Seamlessly integrate with laboratory and radiology systems for test results.
+
+* **Patients:**
+   _User Needs_:
+     - Appointment Scheduling: Easily schedule, reschedule, or cancel appointments online.
+     - Access to Medical Records: View and download personal medical records, test results, and treatment history.
+     - Communication: Receive notifications, reminders, and communicate with healthcare providers.
+
+* **Front Desk/Reception Staff:**
+   _User Needs_:
+     - Appointment Management: Efficiently manage patient appointments and walk-ins.
+     - Patient Check-In: Streamline the check-in process and gather essential patient information.
+     - Queue Management: Monitor and manage patient queues for various services.
+
+* **Billing and Finance Staff:**
+   _User Needs_:
+     - Billing Cycle Management: Generate accurate bills, invoices, and statements.
+     - Insurance Claims Processing: Streamline the processing of insurance claims.
+     - Financial Reporting: Access financial reports and analytics for budgeting and forecasting.
+
+* **Laboratory and Radiology Staff:**
+   _User Needs_:
+     - Order Management: Efficiently manage orders for tests and procedures.
+     - Result Recording and Reporting: Record and report accurate and timely test results.
+     - Equipment Integration: Integrate with laboratory and radiology equipment for seamless data exchange.
+
+* **Pharmacy Staff:**
+   _User Needs:_
+     - Medication Inventory Management: Track and manage medication inventory.
+     - Prescription Processing: Process prescriptions accurately and efficiently.
+     - Integration with Patient Records: Access patient information for safe prescription processing.
+
+* **System Administrators:**
+   _User Needs_:
+     - User Account Management: Administer user accounts, reset passwords, and manage security settings.
+     - System Maintenance: Perform routine maintenance tasks and updates.
+     - Monitoring: Monitor system performance, security, and generate system logs.
+
+* **External Regulatory Authorities:**
+   _User Needs_:
+     - Data Access: Access specific data for regulatory compliance.
+     - Security Measures: Ensure the system adheres to security measures required by regulatory bodies.
+
+* **Technical Support Staff:**
+    _User Needs_:
+      - Issue Resolution: Access tools and information for troubleshooting and resolving technical issues.
+      - System Logs: Access logs and reports for diagnosing system-related problems.
+
+
+
+
+## 2.3	Operating Environmentmeet those needs.
+
 ## 2.3	Operating Environment
 
 Operating environment for Hospital Management System is shown as below-
