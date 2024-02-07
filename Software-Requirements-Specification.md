@@ -334,11 +334,13 @@ some factors and assumptions to consider:
 
 **Acceptance Criteria:**
 
+1. Multiple options for request: The system should have both car and air ambulance.
 1. Initiating the Ambulance Request: The system should provide a clear and user-friendly interface for initiating an ambulance request.
 1. Patient Information Input: When initiating the ambulance request, the system should prompt the user to enter essential information about the patient and a brief description of the medical emergency.
 1. Emergency Contacts and Notifications: The system should allow users to specify emergency contacts who will be notified automatically when an ambulance is requested.
 1. Cancellation Feature: The system should provide a confirmation prompt to avoid accidental cancellations.
 1. Logging and Reporting: The Hospital Management System should maintain a log of all ambulance requests, including details such as the date, time, patient information, and the ambulance assigned.
+1. Alternate system: The system should provide alternate way in case of unavailable ambulance.
 
 **Success:**
 * The patient will be redirected to ambulance request page, if he/she provides information successfully.
@@ -349,6 +351,7 @@ some factors and assumptions to consider:
 **Failure:**
 * If there is an issue in providing information, try again after some time.
 * If the ambulance request is not initiated, then troubleshoot and fix it.
+* In case of unavailable ambulance the system will provide alternate way.
 * If there is an error cancelling ambulance, the error message will appear to user
 
 ### 3.1.2: Make appointment
@@ -362,6 +365,7 @@ some factors and assumptions to consider:
 1. Appointment Confirmation: Users should have the option to confirm or modify the appointment before finalizing.
 1. Reminder Notifications: The system should send appointment confirmation notifications to users via email or SMS.
 1. Rescheduling and Cancellation: The system should allow users to reschedule appointments if needed, and the user should have the option to cancel the appointment.
+1. Alternate doctor option: If the doctor is not available, the system should suggest doctor list with same expertise or schedule list of the doctor of other branch.
 
 **Success:**
 
@@ -384,7 +388,8 @@ some factors and assumptions to consider:
 
 1. I should be able to search for and select the patient for whom I am prescribing medication within the HMS prescription section.
 1. I should be able to enter prescription details, such as medication name, dosage, frequency, and duration, with options for selecting medications from a predefined list or manually entering new ones.
-1. Upon successful entry, a confirmation message should be displayed, indicating that the prescription has been initiated.
+1. The system should provide a database of the patient's previous medicine prescription so that the doctor can study the patient.
+
 
 **Success:**
 * After entering the prescription details, a confirmation message should be displayed, indicating the successful initiation of the prescription.
@@ -474,6 +479,7 @@ for assistance.
 1. Real-time Bed Availability Updates: The system should provide real-time updates on bed availability to avoid double allocations.
 1. Update Patient's Record: After allocation, the system should update the patient's record with the assigned bed details.
 1. Trigger Notifications: The bed allocation process should trigger notifications to relevant hospital staff, including nurses and administrative personnel.
+1. The system should show proper list of available beds and keep scope for bed update.
 
 **Success:**
 * Upon successful bed allocation, a confirmation message should be displayed, indicating the assigned bed details for the patient.
@@ -484,6 +490,7 @@ for assistance.
 * If there are issues accessing the bed information, an error message should guide user on corrective actions.
 * If all beds of a specific type are occupied, the system should notify user, and user should have the option to allocate a different bed type or wait for availability.
 * If there are technical issues during the allocation process, the system should provide an error message.
+* If the bed the patient want is not available the system should show alternate bed options and ensure them they will be updated as soon as the bed is vacant.
 
 ### 3.1.8: Buy medicine
 ***
