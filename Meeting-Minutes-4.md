@@ -1,15 +1,15 @@
-*Date/Location:* 9-02-2024, Google meet
+**Date/Location**: 9-02-2024, Google meet
 
-*Attendees*
+**Attendees**
 - Sadia Afrin (SA)
 - Tama Shil (TS)
 - Prokash Maitra (PM)
 - Pritam Saha (PS)
 - Nasim Hossain (NH)
 
-*Start Time:* 10:00 AM
+**Start Time**: 10:00 AM
 
-*End Time:* 11:20 AM
+**End Time**: 11:20 AM
 
 ## Decisions
 - Discussed about how we will work on sprint-1
