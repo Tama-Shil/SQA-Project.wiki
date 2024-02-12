@@ -6,7 +6,7 @@
 
 **Meeting Length:**  10 minutes
 
-**Daily Task Progress:**
+## Daily Task Progress:
 
 1. **SA** :
   - Added necessary HTML files to interact with the user. (patient\_admission\_form and patient\_admission\_success.)
