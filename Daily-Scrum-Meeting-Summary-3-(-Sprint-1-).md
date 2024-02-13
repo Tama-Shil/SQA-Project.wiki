@@ -10,8 +10,8 @@
 
 SA :
 * Worked on git pull and merging
-* faced issue in inserting records into database
-* planning to resolve the database issue
+* Faced issue in inserting records into database
+* Planning to resolve the database issue
 
 TS :
 * Fixed the Payment design issues.
