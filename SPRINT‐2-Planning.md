@@ -5,6 +5,7 @@ We are going to create a hospital management project using django along with htm
 
 The process of this project will be constructed by using the Agile Scrum model.
 
+Developing New Features, Bug Fixes, Refactoring and some other functionalities will be implemented using Test Driven Development (TDD) approach.
 
 ## Project backlog
 
