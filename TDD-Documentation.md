@@ -16,17 +16,14 @@ Pytest is one of the most popular frameworks for testing python code. There are 
 ## Getting Started with Pytest
 
 * Installation of pyTest:
- 
-![image](https://github.com/Tama-Shil/SQA-Project/assets/51587530/42ee8f44-ea40-487a-9f40-be35b238feed)
 
+![image](https://github.com/Tama-Shil/SQA-Project/assets/51587530/42ee8f44-ea40-487a-9f40-be35b238feed)
 ![image](https://github.com/Tama-Shil/SQA-Project/assets/51587530/ed4c388b-1b22-4e49-8abd-a45ceb4905e1)
 
 * In root directory (where manage.py is located), create a file named pytest.ini.
-
 ![image](https://github.com/Tama-Shil/SQA-Project/assets/51587530/7c79f01f-9f00-49a9-908d-4b741d18c838)
 
  * Create a tests folder in the app folder.
- 
 ![image](https://github.com/Tama-Shil/SQA-Project/assets/51587530/c4472b60-5b03-4504-a708-bf24c09d4bf0)
 
 * Now in tests directory, create a file named test_models.py to write tests for models:
@@ -60,6 +57,7 @@ Fix the error for this failed test case if any found and run again.
 
 ## To Generate Coverage Report:
 * Write the command in terminal:
+
 ![image](https://github.com/Tama-Shil/SQA-Project/assets/51587530/dfc5ef1d-899b-4b70-a63c-e9d2469546ea)
 ![image](https://github.com/Tama-Shil/SQA-Project/assets/51587530/c059d778-3402-47f8-bd6b-75d67ed04c80)
 ![image](https://github.com/Tama-Shil/SQA-Project/assets/51587530/2ec7ae61-5695-42b7-9c17-93f60bac2e27)
