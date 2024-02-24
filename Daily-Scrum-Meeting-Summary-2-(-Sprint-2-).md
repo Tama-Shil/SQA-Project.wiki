@@ -32,5 +32,9 @@
 
 1. Nasim Hossain (NH):
 
+<<<<<<< HEAD
 - Working on implementation of assigned module using TDD.
+=======
+- Working on the implementation of the assigned module using TDD.
+>>>>>>> b1502a943beaaac87b4eac287aa9a3709cea20f4
 - No problems reported so far in the development process.
