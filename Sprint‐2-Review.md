@@ -5,7 +5,7 @@
 **Meeting Length:** 35 minutes
 
 **Start time:** 5.00pm
-**End time:** 8.35pm
+**End time:** 5.35pm
 ## Discussion about Sprint-1 
 ## Sprint-2 backlog:
 
