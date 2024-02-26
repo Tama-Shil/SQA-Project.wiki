@@ -22,5 +22,6 @@
    - Facing some issues in CI configuration.
    
 5. **Nasim Hossain (NH):**
+   - Added authentication to the project 
    - Completed TDD and working on CI process
    - No problems reported so far in the development process.
