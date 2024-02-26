@@ -44,6 +44,8 @@ cd HospitalManagement
 Write the following command -
 
 ```bash
+python manage.py makemigrations
+python manage.py migrate
 python manage.py runserver
 ```
 Click & Follow the link - ```http://127.0.0.1:8000/```
