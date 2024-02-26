@@ -1,6 +1,8 @@
 # SQA Project - Hospital Management System
 
 This is a Django Project for Hospital Management.
+
+
 ![Alt Text](https://github.com/Tama-Shil/SQA-Project/blob/master/resources/photo.jpeg)
 
 ## Getting Started
